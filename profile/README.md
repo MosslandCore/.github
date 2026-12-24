@@ -13,13 +13,13 @@ Keep this minimal: do NOT leak internals.
   </p>
   <p>
     <a href="https://moss.land">
-      <img src="https://img.shields.io/badge/Website-moss.land-black?style=for-the-badge&logo=google-chrome" alt="Website">
+      <img src="https://img.shields.io/badge/Website-moss.land-2563eb?style=flat" alt="Website">
     </a>
     <a href="https://github.com/MosslandOpenDevs">
-      <img src="https://img.shields.io/badge/Open_Source-MosslandOpenDevs-24292e?style=for-the-badge&logo=github" alt="Open Source">
+      <img src="https://img.shields.io/badge/Open_Source-MosslandOpenDevs-24292e?style=flat&logo=github" alt="Open Source">
     </a>
     <a href="mailto:contact@moss.land">
-      <img src="https://img.shields.io/badge/Contact-contact%40moss.land-D14836?style=for-the-badge&logo=gmail" alt="Email">
+      <img src="https://img.shields.io/badge/Contact-contact%40moss.land-D14836?style=flat&logo=gmail" alt="Email">
     </a>
   </p>
 </div>
